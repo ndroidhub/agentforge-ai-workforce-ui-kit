@@ -73,15 +73,15 @@ flowchart LR
 
 ## Free Starter Kit vs Complete 3,000-Screen Mega Bundle
 
-To help engineering teams and product designers evaluate code quality, responsive density, and Dark/Light theming before upgrading, this repository includes the **Free Starter Kit (`Batch 01`: 50 Mobile + 50 Desktop = 100 Free Screens)** in `mobile_flutter_sample/` and `desktop_react_tailwind_sample/`, alongside the complete `docs/` interactive preview:
+To help engineering teams and product designers evaluate code quality, responsive density, and Dark/Light theming before upgrading, this repository includes the **Free Starter Kit (`Batches 01–03`: 150 Mobile + 150 Desktop = 300 Free Screens, 10% Real Bonus Starter)** in `mobile_flutter_sample/` and `desktop_react_tailwind_sample/`, alongside the complete `docs/` interactive preview:
 
-| Feature / Deliverable | Free Starter Kit (`$0+`) | Complete Mega Bundle (Gumroad) |
+| Feature / Deliverable | Free Starter Kit (`$0+`, 10%) | Complete Mega Bundle (Gumroad) |
 | :--- | :---: | :---: |
-| **Mobile Screens (`390×844` Flutter 3.x)** | **50 Screens (`001–050`)** | **1,500 Screens (`001–1500`)** |
-| **Desktop Screens (`1440×900` Flutter + React/Tailwind)** | **50 Screens (`D001–D050`)** | **1,500 Screens (`D001–D1500`)** |
+| **Mobile Screens (`390×844` Flutter 3.x)** | **150 Screens (`001–150`)** | **1,500 Screens (`001–1500`)** |
+| **Desktop Screens (`1440×900` Flutter + React/Tailwind)** | **150 Screens (`D001–D150`)** | **1,500 Screens (`D001–D1500`)** |
 | **Dark & Light Mode Live Switcher** | Included | Included Across All 3,000 Screens |
 | **47 CustomPainter Telemetry Widgets** | Core Subset | Complete 47-Painter Library |
-| **Figma Vector Artboards (`390×844` & `1440×900`)** | 100 Starter SVGs | **3,000 SVGs + 7-Page Figma Suite** |
+| **Figma Vector Artboards (`390×844` & `1440×900`)** | **300 Starter SVGs (`001–150` + `D001–D150`)** | **3,000 SVGs + 7-Page Figma Suite** |
 | **Commercial Agency & Client Project License** | Personal / Evaluation | **Unlimited Commercial Client Projects** |
 | **Direct Access Link** | **[Download Free Starter](https://helpfru.com/free-resources/agentforge-os/download/)** | **[Get Full Mega Bundle](https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit)** |
 

@@ -38691,7 +38691,7 @@ this.aL()},
 HX(a){return B.d6[B.e.ak(B.e.dQ(a-1,50),0,29)]},
 LD(a){var s=this,r=s.x
 if(r!=null)r.bg()
-if(a<=50){s.w=!1
+if(a<=150){s.w=!1
 return}s.w=!1
 s.x=A.cl(B.DT,new A.aiD(s))},
 q7(a){var s,r=this,q=B.e.ak(a,1,1500)
@@ -38741,12 +38741,12 @@ b=A.c([A.aH(A.c([m,A.aF(A.mM(new A.bl(B.mR,new A.Gc(B.zU,A.aoz(A.aqE(B.ac,j,k.d,
 if(k.w){e=B.o.bj(0.72)
 c=A.co(18)
 d=A.fu(d,1.5)
-b.push(A.aqZ(0,A.c1(B.am,A.c1(j,A.aH(A.c([A.a2("Full 3,000-Screen Suite Preview",j,j,j,A.ch().$3$color$fontSize$fontWeight(q,18,B.aQ),j,j),B.bC,A.a2("Screens 001\u2013050 (Mobile & Desktop) are unlocked in the free starter pack. Unlock all 1,500 Mobile + 1,500 Desktop screens at https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit.",j,j,j,A.aE(j,j,i.x,j,j,j,j,j,j,j,j,13,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j),B.eD,A.aD(A.c([A.arS(B.agk,j,j,new A.aiU(k),j,j)],l),B.l,B.tz,B.i,0,j)],l),B.A,B.bd),B.w,j,j,new A.br(f,j,d,c,j,j,B.S),j,j,j,B.Ep,j,j,420),B.w,e,j,j,j,j,j,j,j,j,j)))}return A.a4T(i.a,A.k3(B.eQ,b,B.ac,B.bD,j))}}
+b.push(A.aqZ(0,A.c1(B.am,A.c1(j,A.aH(A.c([A.a2("Full 3,000-Screen Suite Preview",j,j,j,A.ch().$3$color$fontSize$fontWeight(q,18,B.aQ),j,j),B.bC,A.a2("Screens 001\u2013150 (Mobile & Desktop = 10% Free Starter) are unlocked in the free starter pack. Unlock all 1,500 Mobile + 1,500 Desktop screens at https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit.",j,j,j,A.aE(j,j,i.x,j,j,j,j,j,j,j,j,13,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j),B.eD,A.aD(A.c([A.arS(B.agk,j,j,new A.aiU(k),j,j)],l),B.l,B.tz,B.i,0,j)],l),B.A,B.bd),B.w,j,j,new A.br(f,j,d,c,j,j,B.S),j,j,j,B.Ep,j,j,420),B.w,e,j,j,j,j,j,j,j,j,j)))}return A.a4T(i.a,A.k3(B.eQ,b,B.ac,B.bD,j))}}
 A.aiD.prototype={
 $0(){var s,r=this.a
 if(r.c!=null){s=r.e
 s===$&&A.b()
-s=s>50}else s=!1
+s=s>150}else s=!1
 if(s)r.a5(new A.aiC(r))},
 $S:0}
 A.aiC.prototype={
@@ -84459,7 +84459,7 @@ B.aeT=new A.n(!0,B.a3,null,".AppleSystemUIFont",null,null,null,null,null,null,nu
 B.afc=new A.n(!0,B.o,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.f,null,null,null,"blackRedwoodCity labelMedium",null,null,null,null)
 B.acr=new A.n(!0,B.o,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.f,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.agh=new A.dv(B.ae8,B.ad7,B.ae9,B.aeA,B.acP,B.acX,B.adp,B.aev,B.adB,B.aeW,B.ack,B.acC,B.aeT,B.afc,B.acr)
-B.agk=new A.dD("Back to Free Starter (001\u2013050)",null,null,null,null,null,null,null,null)
+B.agk=new A.dD("Back to Free Starter (001\u2013150)",null,null,null,null,null,null,null,null)
 B.agx=new A.zL(0,"system")
 B.agy=new A.zL(1,"light")
 B.eF=new A.zL(2,"dark")
