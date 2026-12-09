@@ -7,7 +7,7 @@
 ![Dual Theme](https://img.shields.io/badge/Theme-Dark_%2B_Light_Live_Toggle-4F7DF3?style=for-the-badge)
 ![Tests](https://img.shields.io/badge/Overflow_Audit-3000%2F3000_Passed-10B981?style=for-the-badge)
 
-> **Primary Showcase & Free Starter Hub:** Explore the complete interactive screen gallery, architectural guides, and verified starter download directly on **[HelpFru — AgentForge OS UI Kit](https://helpfru.com/ui-kits/agentforge-ai-workforce-ui-kit/)** or grab the **[Free Starter ZIP](https://helpfru.com/free-resources/agentforge-ai-workforce-ui-kit/download/)**.
+> **Primary Showcase & Free Starter Hub:** Explore the complete interactive screen gallery, architectural guides, and verified starter download directly on **[HelpFru — AgentForge OS UI Kit](https://helpfru.com/ui-kits/agentforge-os/)** or grab the **[Free Starter ZIP](https://helpfru.com/free-resources/agentforge-os/download/)**.
 >
 > **Full 3,000-Screen Commercial Bundle:** Unlock all **1,500 Mobile + 1,500 Desktop** screens across Flutter 3.x, React + Tailwind CSS, and the 7-Page Figma Suite on **[Gumroad](https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit)**.
 
@@ -83,7 +83,7 @@ To help engineering teams and product designers evaluate code quality, responsiv
 | **47 CustomPainter Telemetry Widgets** | Core Subset | Complete 47-Painter Library |
 | **Figma Vector Artboards (`390×844` & `1440×900`)** | 100 Starter SVGs | **3,000 SVGs + 7-Page Figma Suite** |
 | **Commercial Agency & Client Project License** | Personal / Evaluation | **Unlimited Commercial Client Projects** |
-| **Direct Access Link** | **[Download Free Starter](https://helpfru.com/free-resources/agentforge-ai-workforce-ui-kit/download/)** | **[Get Full Mega Bundle](https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit)** |
+| **Direct Access Link** | **[Download Free Starter](https://helpfru.com/free-resources/agentforge-os/download/)** | **[Get Full Mega Bundle](https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit)** |
 
 ---
 
@@ -278,7 +278,7 @@ Yes. Every screen uses `AgentForgeColors.of(context)` and includes a built-in `F
 Both stacks share identical screen IDs (`001–1500` / `D001–D1500`), batch groupings (`Batch 01`–`Batch 30`), US enterprise mock datasets, and hex color palettes derived from `figma_design_kit/design_tokens.json`.
 
 **4. Where can I preview the full screen gallery and download the Free Starter Kit?**  
-Visit **[HelpFru — AgentForge OS UI Kit](https://helpfru.com/ui-kits/agentforge-ai-workforce-ui-kit/)** for the curated preview gallery and setup guide, or download the starter directly from **[HelpFru Free Resources](https://helpfru.com/free-resources/agentforge-ai-workforce-ui-kit/download/)**. For the full 3,000-screen bundle across Flutter, React/Tailwind, and Figma, get it on **[Gumroad](https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit)**.
+Visit **[HelpFru — AgentForge OS UI Kit](https://helpfru.com/ui-kits/agentforge-os/)** for the curated preview gallery and setup guide, or download the starter directly from **[HelpFru Free Resources](https://helpfru.com/free-resources/agentforge-os/download/)**. For the full 3,000-screen bundle across Flutter, React/Tailwind, and Figma, get it on **[Gumroad](https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit)**.
 
 ---
 
@@ -286,7 +286,7 @@ Visit **[HelpFru — AgentForge OS UI Kit](https://helpfru.com/ui-kits/agentforg
 
 - **Studio:** NdroidHub / NdroidHub Studio (`@ndroidhub`)
 - **Support Email:** `ndroidhub@tuta.io`
-- **HelpFru Hub:** https://helpfru.com/ui-kits/agentforge-ai-workforce-ui-kit/
+- **HelpFru Hub:** https://helpfru.com/ui-kits/agentforge-os/
 - **Gumroad Storefront:** https://ndroidhub.gumroad.com/l/agentforge-ai-workforce-ui-kit
 
 ---
